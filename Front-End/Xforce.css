@@ -1,0 +1,791 @@
+@import url("xpander.css");
+
+.product-kicker {
+  margin-bottom: 8px;
+  color: var(--blue-300);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.product-lead,
+.price-note,
+.section-copy {
+  color: var(--text-soft);
+}
+
+.product-lead {
+  margin: 12px 0 16px;
+  font-size: 17px;
+}
+
+.xforce-prices li {
+  align-items: flex-start;
+}
+
+.xforce-prices li strong {
+  text-align: right;
+}
+
+.xforce-prices small {
+  display: block;
+  color: var(--text-soft);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.price-note {
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+.equipment {
+  background:
+    radial-gradient(circle at 85% 20%, rgba(108, 192, 255,  0.1), transparent 28%),
+    var(--blue-700);
+}
+
+.equipment-heading {
+  max-width: 760px;
+}
+
+.equipment-heading .section-title {
+  margin-bottom: 10px;
+}
+
+.equipment-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  margin-top: 28px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  list-style: none;
+}
+
+.equipment-list li {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-height: 100px;
+  padding: 18px 20px;
+  background: var(--blue-800);
+}
+
+.equipment-list strong {
+  color: var(--blue-300);
+}
+
+.equipment-list span {
+  color: var(--text-soft);
+}
+
+.version-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.version-card {
+  padding: 16px;
+}
+
+.variant-price {
+  color: var(--blue-300);
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.variant-offer {
+  min-height: 42px;
+  margin: 4px 0 10px;
+  color: var(--text-soft);
+  font-size: 13px;
+}
+
+.version-card .btn {
+  margin-top: auto;
+}
+
+.section-copy {
+  max-width: 760px;
+}
+
+@media (max-width: 1100px) {
+  .version-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .version-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .xforce-prices li {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .xforce-prices li strong {
+    text-align: left;
+  }
+
+  .equipment-list,
+  .version-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .variant-offer {
+    min-height: 0;
+  }
+}
+
+/* KHÁM PHÁ */
+
+.xforce-explore {
+    --xf-navy: #0B2A55;
+    --xf-card: #143660;
+    --xf-card-light: #173E6B;
+    --xf-card-hover: #204C7C;
+    --xf-border: #294D75;
+    --xf-text: #EAF3FF;
+    --xf-muted: #C5D8EF;
+    --xf-blue: #70BDF5;
+    --xf-red: #d71920;
+
+    background: var(--xf-navy);
+    color: var(--xf-text);
+    overflow: hidden;
+}
+
+.xforce-container {
+    width: min(1200px, calc(100% - 40px));
+    margin: 0 auto;
+}
+
+/* HEADING */
+
+.xforce-heading {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 90px 20px 65px;
+}
+
+.xforce-eyebrow,
+.xforce-section-heading > span {
+    display: inline-block;
+    color: var(--xf-blue);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+.xforce-heading h2 {
+    font-size: clamp(28px, 4vw, 42px);
+    color: #fff;
+    margin-bottom: 18px;
+}
+
+.xforce-heading p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: var(--xf-muted);
+}
+
+.xforce-section {
+    padding: 85px 0;
+    background: var(--xf-navy);
+}
+
+.xforce-section-heading {
+    max-width: 760px;
+    margin-bottom: 45px;
+}
+
+.xforce-section-heading h2 {
+    font-size: clamp(27px, 3.5vw, 38px);
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.xforce-section-heading p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--xf-muted);
+}
+
+/* SHOWCASE ZICZAC */
+
+.xforce-showcase {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.xforce-showcase-image {
+    height: 480px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: var(--xf-card-light);
+}
+
+.xforce-showcase-image img,
+.xforce-engine-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.xforce-showcase-content {
+    padding: 15px 0;
+}
+
+.xforce-number {
+    display: inline-block;
+    color: var(--xf-blue);
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.xforce-showcase-content h3 {
+    color: #fff;
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+.xforce-showcase-content > p {
+    color: var(--xf-muted);
+    line-height: 1.9;
+    margin-bottom: 28px;
+}
+
+.xforce-detail-list {
+    display: grid;
+    gap: 20px;
+}
+
+.xforce-detail-list article {
+    padding-left: 18px;
+    border-left: 3px solid var(--xf-blue);
+}
+
+.xforce-detail-list h4,
+.xforce-interior-features h4 {
+    color: #fff;
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.xforce-detail-list p,
+.xforce-interior-features p {
+    color: var(--xf-muted);
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* THONG SO NGOAI THAT */
+
+.xforce-spec-highlight {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background: var(--xf-card-light);
+    color: #fff;
+    border: 1px solid var(--xf-border);
+    border-radius: 12px;
+    margin-top: 35px;
+    padding: 32px 20px;
+}
+
+.xforce-spec-highlight > div {
+    text-align: center;
+    padding: 10px;
+    border-right: 1px solid rgba(255,255,255,.2);
+}
+
+.xforce-spec-highlight > div:last-child {
+    border: none;
+}
+
+.xforce-spec-highlight span {
+    font-size: 32px;
+    font-weight: 800;
+    color: #fff;
+}
+
+.xforce-spec-highlight strong {
+    color: var(--xf-blue);
+    font-size: 15px;
+}
+
+.xforce-spec-highlight p {
+    color: var(--xf-muted);
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+/* NOI THAT */
+
+.xforce-interior {
+    background: var(--xf-navy);
+}
+
+.xforce-reverse .xforce-showcase-image {
+    order: 2;
+}
+
+.xforce-reverse .xforce-showcase-content {
+    order: 1;
+}
+
+.xforce-interior-features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.xforce-interior-features article {
+    padding: 18px;
+    background: var(--xf-card);
+    border: 1px solid var(--xf-border);
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.xforce-interior-features article:hover {
+    background: var(--xf-card-hover);
+    border-color: var(--xf-blue);
+    transform: translateY(-3px);
+}
+
+.xforce-interior-features small {
+    display: block;
+    margin-top: 10px;
+    color: var(--xf-blue);
+    font-size: 11px;
+}
+
+.xforce-interior-banner {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 35px;
+    background: var(--xf-card);
+    border: 1px solid var(--xf-border);
+    border-radius: 10px;
+    padding: 30px 15px;
+}
+
+.xforce-interior-banner > div {
+    text-align: center;
+    border-right: 1px solid var(--xf-border);
+}
+
+.xforce-interior-banner > div:last-child {
+    border: none;
+}
+
+.xforce-interior-banner span {
+    display: block;
+    color: #fff;
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.xforce-interior-banner p {
+    color: var(--xf-muted);
+    font-size: 13px;
+}
+
+/* VAN HANH */
+
+.xforce-performance {
+    background: var(--xf-navy);
+}
+
+.xforce-engine {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.xforce-engine-image {
+    height: 350px;
+    border-radius: 12px;
+    overflow: hidden;
+    background: var(--xf-card-light);
+}
+
+.xforce-engine-content h3 {
+    font-size: 30px;
+    color: #fff;
+    margin-bottom: 16px;
+}
+
+.xforce-engine-content p {
+    color: var(--xf-muted);
+    line-height: 1.9;
+}
+
+.xforce-engine-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.xforce-engine-tags span {
+    background: var(--xf-card-light);
+    color: var(--xf-blue);
+    border: 1px solid var(--xf-border);
+    padding: 10px 18px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* CAC CHE DO LAI */
+
+.xforce-drive-modes {
+    margin-top: 60px;
+}
+
+.xforce-modes-heading {
+    margin-bottom: 25px;
+}
+
+.xforce-modes-heading > span {
+    color: var(--xf-blue);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.xforce-modes-heading h3 {
+    color: #fff;
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+.xforce-modes-heading p {
+    color: var(--xf-muted);
+}
+
+.xforce-mode-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.xforce-mode-grid article {
+    min-height: 180px;
+    background: var(--xf-card);
+    border: 1px solid var(--xf-border);
+    border-bottom: 4px solid var(--xf-blue);
+    border-radius: 10px;
+    padding: 24px 20px;
+    transition: 0.3s ease;
+}
+
+.xforce-mode-grid article:hover {
+    background: var(--xf-card-hover);
+    transform: translateY(-4px);
+}
+
+.xforce-mode-grid article > span {
+    color: var(--xf-blue);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.xforce-mode-grid h4 {
+    font-size: 23px;
+    color: #fff;
+    margin: 25px 0 8px;
+}
+
+.xforce-mode-grid p {
+    color: var(--xf-muted);
+    font-size: 14px;
+}
+
+.xforce-mode-grid .xforce-mode-wet {
+    background: var(--xf-card-light);
+    border-color: var(--xf-blue);
+}
+
+.xforce-mode-wet h4,
+.xforce-mode-wet p {
+    color: #fff;
+}
+
+.xforce-mode-wet small {
+    display: block;
+    color: var(--xf-muted);
+    font-size: 11px;
+    margin-top: 12px;
+    line-height: 1.5;
+}
+
+/* BAN KINH QUAY VONG */
+
+.xforce-turning {
+    display: grid;
+    grid-template-columns: 0.7fr 1.3fr;
+    align-items: center;
+    gap: 35px;
+    background: var(--xf-card-light);
+    border: 1px solid var(--xf-border);
+    color: #fff;
+    padding: 35px 40px;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+.xforce-turning > div:first-child {
+    border-right: 1px solid rgba(255,255,255,.2);
+}
+
+.xforce-turning span {
+    display: block;
+    color: var(--xf-blue);
+    font-size: 38px;
+    font-weight: 800;
+}
+
+.xforce-turning p {
+    color: var(--xf-muted);
+    line-height: 1.7;
+    margin-top: 8px;
+}
+
+.xforce-turning h3 {
+    font-size: 22px;
+    color: #fff;
+}
+
+/* AN TOAN */
+
+.xforce-safety {
+    background: var(--xf-navy);
+}
+
+.xforce-safety-feature {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 18px;
+}
+
+.xforce-safety-main {
+    min-height: 220px;
+    background: var(--xf-card-light);
+    border: 1px solid var(--xf-border);
+    color: #fff;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.xforce-safety-main > span,
+.xforce-safety-grid article > span {
+    display: block;
+    color: var(--xf-blue);
+    font-size: 13px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.xforce-safety-main strong {
+    display: block;
+    font-size: 26px;
+    margin-bottom: 12px;
+    color: #fff;
+}
+
+.xforce-safety-main p {
+    color: var(--xf-muted);
+    line-height: 1.8;
+}
+
+.xforce-safety-ayc {
+    background: #173E6B;
+}
+
+.xforce-safety-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 18px;
+}
+
+.xforce-safety-grid article {
+    padding: 25px 20px;
+    background: var(--xf-card);
+    border: 1px solid var(--xf-border);
+    border-top: 3px solid var(--xf-blue);
+    border-radius: 9px;
+    transition: 0.3s ease;
+}
+
+.xforce-safety-grid article:hover {
+    background: var(--xf-card-hover);
+    transform: translateY(-4px);
+}
+
+.xforce-safety-grid article > span {
+    color: var(--xf-blue);
+    margin-bottom: 25px;
+}
+
+.xforce-safety-grid h3 {
+    color: #fff;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.xforce-safety-grid p {
+    color: var(--xf-muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.xforce-safety-note {
+    color: var(--xf-muted);
+    font-size: 12px;
+    margin-top: 22px;
+    line-height: 1.6;
+    opacity: 0.8;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .xforce-showcase,
+    .xforce-engine {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .xforce-reverse .xforce-showcase-image,
+    .xforce-reverse .xforce-showcase-content {
+        order: initial;
+    }
+
+    .xforce-showcase-image {
+        height: 400px;
+    }
+
+    .xforce-mode-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .xforce-safety-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .xforce-container {
+        width: min(100% - 30px, 1200px);
+    }
+
+    .xforce-section {
+        padding: 55px 0;
+    }
+
+    .xforce-heading {
+        padding: 60px 20px 40px;
+    }
+
+    .xforce-showcase-image,
+    .xforce-engine-image {
+        height: 260px;
+    }
+
+    .xforce-interior-features,
+    .xforce-spec-highlight,
+    .xforce-interior-banner,
+    .xforce-safety-feature,
+    .xforce-safety-grid,
+    .xforce-turning {
+        grid-template-columns: 1fr;
+    }
+
+    .xforce-spec-highlight > div,
+    .xforce-interior-banner > div {
+        border-right: none;
+        border-bottom: 1px solid rgba(255,255,255,.2);
+        padding: 18px 10px;
+    }
+
+    .xforce-spec-highlight > div:last-child,
+    .xforce-interior-banner > div:last-child {
+        border-bottom: none;
+    }
+
+    .xforce-mode-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .xforce-turning {
+        gap: 20px;
+        padding: 25px;
+    }
+
+    .xforce-turning > div:first-child {
+        border-right: none;
+        border-bottom: 1px solid rgba(255,255,255,.2);
+        padding-bottom: 20px;
+    }
+}
+
+
+
+/* Kích hoạt transition khi chuyển giữa các trang */
+@view-transition {
+    navigation: auto;
+}
+
+/* Thời gian và kiểu chuyển động */
+::view-transition-group(root) {
+    animation-duration: 0.7s;
+    animation-timing-function: ease-in-out;
+}
+
+/* Trang cũ trượt sang trái */
+::view-transition-old(root) {
+    animation: slide-out 0.7s ease-in-out both;
+}
+
+/* Trang mới trượt từ phải sang */
+::view-transition-new(root) {
+    animation: slide-in 0.7s ease-in-out both;
+}
+
+@keyframes slide-out {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+@keyframes slide-in {
+    from {
+        transform: translateX(100%);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+}

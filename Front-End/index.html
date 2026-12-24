@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Mitsubishi Motors Bạch Đằng</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bitcount+Ink:wght@100..900&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    </head>
+<body>
+    <header class="site-header">
+        <div class="header-top">
+            <div class="container header-top-inner">
+                <a href="#" class="logo-box">
+                    <svg width="46" height="40" viewBox="0 0 100 86" fill="#d7000f">
+                        <polygon points="50,0 66,28 50,56 34,28" />
+                        <polygon points="50,56 82,56 98,84 66,84" />
+                        <polygon points="50,56 18,56 2,84 34,84" />
+                    </svg>
+                    <div class="logo-text">
+                        <strong>MITSUBISHI<br>MOTORS</strong>
+                        <span>Drive your Ambition</span>
+                    </div>
+                </a>
+
+                <div class="dealer-info">
+                    <h1 class="dealer-name">MITSUBISHI MOTORS BẠCH ĐẰNG</h1>
+                    <p class="dealer-address">TÂN SƠN NHÌ, TP THỦ ĐỨC, TP HCM</p>
+                </div>
+
+                <div class="header-tools">
+                    <button class="search-btn" type="button" aria-label="Tìm kiếm">🔍</button>
+                    <div class="hotline-text"> HOTLINE: <span>098 123 4567</span>  </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!--  NAV BAR NỀN ĐEN -->
+        <div class="header-bottom">
+            <div class="container header-bottom-inner">
+                <nav class="main-nav">
+                    <a href="#" class="active">TRANG CHỦ</a>
+                    <div class="dropdown">
+                        <a href="#cars">DÒNG XE ▾</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="destinator.html">Mitsubishi Destinator</a></li>
+                            <li><a href="xpander.html">Mitsubishi Xpander</a></li>
+                            <li><a href="xpandercross.html">Mitsubishi Xpander Cross</a></li>
+                            <li><a href="Xforce.html">Mitsubishi Xforce</a></li>
+                        </ul>
+                    </div>
+                    <a href="#news">TIN TỨC</a>
+                    <a href="#cars">BẢNG GIÁ</a>
+                    <a href="#quote-form">ĐĂNG KÝ LÁI THỬ</a>
+                    <a href="#contact">LIÊN HỆ</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SLIDER -->
+        <section class="hero" aria-label="Xe nổi bật">
+            <div class="slides">
+                <article class="slide active">
+                    <img src="https://mitsubishihaiphong.vn/wp-content/uploads/2024/01/ra-mat-xforce-mitsubishihaiphong.vn_.jpg" alt="Mitsubishi Xforce">
+                    <div class="slide-info">
+                        <h2>Mitsubishi Xforce</h2>
+                        <p class="slide-price">Giá từ: 599.000.000 VNĐ</p>
+                        <div class="slide-actions">
+                            <a href="#quote-form" class="btn btn-blue" data-car="Mitsubishi Xforce">Báo giá lăn bánh</a>
+                            <a href="Xforce.html" class="btn btn-outline-light">Xem xe</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="slide">
+                    <img src="image/Destinator.jpg" alt="Mitsubishi New Destinator">
+                    <div class="slide-info">
+                        <h2>Mitsubishi New Destinator</h2>
+                        <p class="slide-price">Giá từ: 741.000.000 VNĐ</p>
+                        <div class="slide-actions">
+                            <a href="#quote-form" class="btn btn-blue" data-car="Mitsubishi New Destinator">Báo giá lăn bánh</a>
+                            <a href="#cars" class="btn btn-outline-light">Xem xe</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="slide">
+                    <img src="https://www.mitsubishi-motors.com.vn/w/wp-content/uploads/2021/12/20MY_XPANDER_RHD-A2_front-left_M13_master-rev-1.jpg" alt="Mitsubishi Xpander Cross New" alt="Mitsubishi Xpander Cross New">
+                    <div class="slide-info">
+                        <h2>Mitsubishi Xpander Cross New</h2>
+                        <p class="slide-price">Giá từ: 535.000.000 VNĐ</p>
+                        <div class="slide-actions">
+                            <a href="#quote-form" class="btn btn-blue" data-car="Mitsubishi Xpander Cross New">Báo giá lăn bánh</a>
+                            <a href="#cars" class="btn btn-outline-light">Xem xe</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <button class="slide-arrow prev" aria-label="Slide trước">&#10094;</button>
+            <button class="slide-arrow next" aria-label="Slide sau">&#10095;</button>
+            <div class="slide-dots"></div>
+        </section>
+
+        <!-- GIỚI THIỆU ĐẠI LÝ -->
+        <section class="section about" id="about">
+            <div class="container">
+                <div class="about-head">
+                    <img class="about-photo" src="image/tri.png" alt="Showroom Mitsubishi Motors Bạch Đằng">
+                    <div class="about-title">
+                        <span class="about-dealer">MITSUBISHI MOTORS BẠCH ĐẰNG</span>
+                        <strong class="about-dept">PHÒNG KINH DOANH</strong>
+                    </div>
+                    <div class="about-hotline">
+                        <span class="hotline-label">Hotline</span>
+                        <a href="tel:0981234567" class="hotline-number">098 123 4567</a>
+                    </div>
+                    <ul class="about-list">
+                        <li>Đăng ký lái thử xe.</li>
+                        <li>Nhận báo giá lăn bánh.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ƯU ĐÃI -->
+        <section class="section promo">
+            <div class="container promo-inner">
+                <div>
+                    <h2 class="section-title">ƯU ĐÃI &amp; KHUYẾN MÃI</h2>
+                    <p>Quà tặng dành cho khách hàng gửi yêu cầu báo giá Online.</p>
+                    <p><em>* Quý khách vui lòng liên hệ hotline tư vấn, nhận thông tin ưu đãi và khuyến mãi.</em></p>
+                </div>
+                <a href="tel:0981234567" class="btn btn-blue btn-square">Hotline: 098 123 4567</a>
+            </div>
+        </section>
+
+        <!-- DÒNG XE / BẢNG GIÁ -->
+        <section class="section cars" id="cars">
+            <div class="container">
+                <h2 class="section-title">DÒNG XE MITSUBISHI</h2>
+                <div class="car-grid">
+                    <article class="car-card">
+                        <img src="image/Destinator.jpg" alt="Mitsubishi New Destinator">
+                        <h3>MITSUBISHI NEW DESTINATOR</h3>
+                        <p class="car-price">GIÁ TỪ: 741.000.000 VNĐ</p>
+                        <div class="car-actions">
+                            <a href="#quote-form" class="btn btn-blue" data-car="Mitsubishi New Destinator">Báo giá lăn bánh</a>
+                            <a href="destinator.html" class="btn btn-outline">Xem xe</a>
+                        </div>
+                    </article>
+                    <article class="car-card">
+                        <img src="https://mitsubishibenthanh.vn/wp-content/uploads/2025/11/BBB07143-scaled.jpg" alt="Mitsubishi New Xpander">
+                        <h3>MITSUBISHI NEW XPANDER</h3>
+                        <p class="car-price">GIÁ TỪ: 495.000.000 VNĐ</p>
+                        <div class="car-actions">
+                            <a href="#quote-form" class="btn btn-blue" data-car="Mitsubishi New Xpander">Báo giá lăn bánh</a>
+                            <a href="xpander.html" class="btn btn-outline">Xem xe</a>
+                        </div>
+                    </article>
+                    <article class="car-card">
+                        <img src="https://www.mitsubishi-motors.com.vn/w/wp-content/uploads/2021/12/20MY_XPANDER_RHD-A2_front-left_M13_master-rev-1.jpg" alt="Mitsubishi Xpander Cross New">
+                        <h3>MITSUBISHI XPANDER CROSS NEW</h3>
+                        <p class="car-price">GIÁ TỪ: 699.000.000 VNĐ</p>
+                        <div class="car-actions">
+                            <a href="#quote-form" class="btn btn-blue" data-car="Mitsubishi Xpander Cross New">Báo giá lăn bánh</a>
+                            <a href="xpandercross.html" class="btn btn-outline">Xem xe</a>
+                        </div>
+                    </article>
+                    <article class="car-card">
+                        <img src="image/Xforce.jpg" alt="Mitsubishi Xforce">
+                        <h3>MITSUBISHI XFORCE</h3>
+                        <p class="car-price">GIÁ TỪ: 599.000.000 VNĐ</p>
+                        <div class="car-actions">
+                            <a href="#quote-form" class="btn btn-blue" data-car="Mitsubishi Xforce">Báo giá lăn bánh</a>
+                            <a href="Xforce.html" class="btn btn-outline">Xem xe</a>
+                        </div>
+                    </article>
+
+                </div>
+                <p class="price-note">* Giá niêm yết tham khảo, chưa gồm chi phí lăn bánh. Liên hệ hotline để nhận giá và ưu đãi mới nhất.</p>
+            </div>
+        </section>
+
+        <!-- TIN TỨC -->
+        <section class="section news" id="news">
+            <div class="container">
+                <div class="news-head">
+                    <div>
+                        <h2 class="section-title">TIN TỨC &amp; SỰ KIỆN</h2>
+                        <p>Những mẫu xe Mitsubishi hoàn toàn mới, sự kết hợp tinh hoa giữa công nghệ tối tân và thiết kế sang trọng.<br>
+                        Theo dõi thông tin và bảng giá sản phẩm mới nhất từ Mitsubishi Motors Bạch Đằng.</p>
+                    </div>
+                    <a href="#" class="btn btn-blue">Xem thêm</a>
+                </div>
+                <div class="news-grid">
+                    <a href="https://youtu.be/Q0SCHPVxyAQ?si=Kzij-ZN1qLfMTcQe" class="news-main">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ07IRPgnCsU4HEyWGtZpuiJSnv7iKWkux91YCnAdU_6g&s=10" alt="Mitsubishi Xforce">
+                        <span class="play-icon" aria-hidden="true"></span>
+                    </a>
+                    <div class="news-list">
+                        <a href="https://vnexpress.net/oto-xe-may/v-car/dong-xe/mitsubishi-xforce-260" class="news-item">
+                            <img src="https://i1-vnexpress.vnecdn.net/2026/05/11/XforceGLXvnexpress14jpg-1778488079.jpg?w=750&h=450&q=100&dpr=2&fit=crop&s=bZW_p6fSrM5IL1YUE1tzfQ" alt="">
+                            <div>
+                                <h3>Mitsubishi XFORCE hoàn toàn mới</h3>
+                                <span class="news-more">=>  XEM THÊM</span>
+                            </div>
+                        </a>
+                        <a href="https://www.mitsubishi-motors.com.vn/dich-vu/bao-duong-dinh-ky" class="news-item">
+                            <img src="https://www.mitsubishi-motors.com.vn/w/wp-content/uploads/2020/10/Picture1.jpg" alt="">
+                            <div>
+                                <h3>Bảo dưỡng nhanh</h3>
+                                <span class="news-more">=>  XEM THÊM</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FORM BÁO GIÁ / LÁI THỬ -->
+        <section class="section quote" id="quote-form">
+            <div class="container quote-inner">
+                <div class="quote-intro">
+                    <h2 class="section-title">ĐĂNG KÝ LÁI THỬ &amp; NHẬN BÁO GIÁ</h2>
+                    <p>Để lại thông tin, tư vấn viên Mitsubishi Bạch Đằng sẽ gọi lại cho bạn trong thời gian sớm nhất.</p>
+                </div>
+                <form class="quote-form" id="quoteForm" novalidate>
+                    <label>Họ và tên
+                        <input type="text" name="name" required autocomplete="name">
+                    </label>
+                    <label>Số điện thoại
+                        <input type="tel" name="phone" required autocomplete="tel" inputmode="numeric" pattern="0[0-9]{9}">
+                    </label>
+                    <label>Dòng xe quan tâm
+                        <select name="car" id="carSelect">
+                            <option>Mitsubishi New Destinator</option>
+                            <option>Mitsubishi New Xpander</option>
+                            <option>Mitsubishi Xpander Cross New</option>
+                            <option>Mitsubishi Xforce</option>
+                        </select>
+                    </label>
+                    <label>Bạn cần
+                        <select name="need">
+                            <option>Báo giá lăn bánh</option>
+                            <option>Đăng ký lái thử</option>
+                        </select>
+                    </label>
+                    <button type="submit" class="btn btn-blue">Gửi thông tin</button>
+                    <p class="form-msg" id="formMsg" role="status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER / LIÊN HỆ -->
+    <footer class="site-footer" id="contact">
+        <div class="container footer-inner">
+            <div>
+                <h3>MITSUBISHI MOTORS BẠCH ĐẰNG</h3>
+                <p>Showroom Mitsubishi Motors Bạch Đằng</p>
+                <p>Địa chỉ: Tân Sơn Nhì, TP Thủ Đức, TP HCM.</p>
+            </div>
+            <div>
+                <h3>HỖ TRỢ KHÁCH HÀNG</h3>
+                <p>Hotline: <a href="tel:0981234567">098 123 4567</a></p>
+                <p>Email: <a href="mailto:lienhe@mitsubishi-bachdang.vn">lienhe@mitsubishi-bachdang.vn</a></p>
+            </div>
+            <div>
+                <h3>FOLLOW</h3>
+                <div class="social">
+                    <a href="mailto:lienhe@mitsubishi-bachdang.vn" aria-label="Email">&#9993;</a>
+                    <a href="tel:0981234567" aria-label="Gọi điện">&#9742;</a>
+                    <a href="#" aria-label="YouTube">&#9654;</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Nút nổi Zalo + gọi -->
+    <div class="float-btns">
+        <a href="https://zalo.me/0981234567" class="float-zalo" aria-label="Chat Zalo" target="_blank" rel="noopener">Zalo</a>
+        <a href="tel:0981234567" class="float-call" aria-label="Gọi hotline">&#9742;</a>
+    </div>
+
+    <script src="main.js"></script>
+    <script src="xpander.js?v=2"></script>
+</body>
+</html>
