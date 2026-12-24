@@ -201,3 +201,27 @@ document.querySelectorAll('[data-car]').forEach((btn) => {
     results.querySelector('a')?.click();
   });
 })();
+
+//
+const navToggle = document.querySelector(".nav-toggle");
+const mainNav = document.querySelector("#main-nav");
+const dropdown = document.querySelector(".header-bottom .dropdown");
+const dropdownTrigger = document.querySelector(".header-bottom .dropdown-trigger");
+
+if (navToggle && mainNav) {
+    navToggle.addEventListener("click", () => {
+        const isOpen = mainNav.classList.toggle("is-open");
+        navToggle.setAttribute("aria-expanded", String(isOpen));
+    });
+}
+
+if (dropdown && dropdownTrigger) {
+    dropdownTrigger.addEventListener("click", (e) => {
+        if (window.innerWidth <= 900) {
+            e.preventDefault();
+            const isOpen = dropdown.classList.toggle("is-open");
+            dropdownTrigger.setAttribute("aria-expanded", String(isOpen));
+        }
+    });
+}
+

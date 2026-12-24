@@ -210,7 +210,7 @@
 @media (max-width: 900px) {
   .header-top-inner,
   .header-bottom-inner {
-    flex-direction: column;
+    flex-direction: row;
     text-align: center;
     padding: 10px 16px;
   }
@@ -794,4 +794,96 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 @keyframes slide-in {
     from { transform: translateX(100%); }
     to { transform: translateX(0); }
+}
+
+/* NAV BAR RESPONSIVE */
+
+/* ---------- NAVBAR RESPONSIVE ---------- */
+
+/* Desktop */
+.nav-toggle {
+    display: none;
+}
+
+.header-bottom-inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Mobile + Tablet */
+@media (max-width: 900px) {
+
+    .header-bottom-inner {
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        padding: 8px 20px;
+    }
+
+    .nav-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 42px;
+        height: 42px;
+        border: 1px solid #555;
+        border-radius: 5px;
+        background: transparent;
+        color: white;
+        font-size: 24px;
+        cursor: pointer;
+    }
+
+    .main-nav {
+        display: none;
+        flex: 0 0 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        height: auto;
+        margin-top: 8px;
+        border-top: 1px solid #333;
+    }
+
+    .main-nav.is-open {
+        display: flex;
+    }
+
+    .main-nav > a,
+    .dropdown-trigger {
+        display: block;
+        padding: 13px 14px;
+        border-bottom: 1px solid #333;
+    }
+
+    /* Dropdown trên mobile */
+    .dropdown-menu {
+        position: static;
+        display: none;
+        min-width: 0;
+        padding: 0 0 6px 16px;
+        background: #111;
+        border-top: none;
+        border-radius: 0;
+        box-shadow: none;
+
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        transition: none;
+    }
+
+    .dropdown.is-open .dropdown-menu {
+        display: block;
+    }
+
+    .dropdown-menu li {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .dropdown-menu li a {
+        padding: 10px 14px;
+    }
 }

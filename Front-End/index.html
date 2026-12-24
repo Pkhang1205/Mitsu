@@ -41,10 +41,23 @@
         <!--  NAV BAR NỀN ĐEN -->
         <div class="header-bottom">
             <div class="container header-bottom-inner">
-                <nav class="main-nav">
+
+                <button
+                    type="button"
+                    class="nav-toggle"
+                    aria-expanded="false"
+                    aria-controls="main-nav"
+                    aria-label="Mở menu"
+                >
+                    ☰
+                </button>
+
+                <nav class="main-nav" id="main-nav">
                     <a href="#" class="active">TRANG CHỦ</a>
                     <div class="dropdown">
-                        <a href="#cars">DÒNG XE ▾</a>
+                        <a href="#cars" class="dropdown-trigger" aria-expanded="false">
+                            DÒNG XE ▾
+                        </a>
                         <ul class="dropdown-menu">
                             <li><a href="destinator.html">Mitsubishi Destinator</a></li>
                             <li><a href="xpander.html">Mitsubishi Xpander</a></li>
@@ -52,6 +65,7 @@
                             <li><a href="Xforce.html">Mitsubishi Xforce</a></li>
                         </ul>
                     </div>
+
                     <a href="#news">TIN TỨC</a>
                     <a href="#cars">BẢNG GIÁ</a>
                     <a href="#quote-form">ĐĂNG KÝ LÁI THỬ</a>
