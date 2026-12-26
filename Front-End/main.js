@@ -225,3 +225,26 @@ if (dropdown && dropdownTrigger) {
     });
 }
 
+if (typeof ScrollReveal !== 'undefined') {
+    const sr = ScrollReveal({
+        origin: 'bottom',     // Trượt từ dưới lên ('top', 'left', 'right', 'bottom')
+        distance: '36px',     // Khoảng cách trượt
+        duration: 750,        // Thời gian chạy hiệu ứng (800ms = 0.8s)
+        easing: 'ease-out',   // Độ trễ trước khi bắt đầu
+        reset: false,         // false: chỉ chạy 1 lần khi cuộn tới; true: cuộn lên xuống chạy lại
+        mobile: true
+    });
+
+    // Bắt đầu từ section dòng xe (#cars)
+    sr.reveal('#cars .section-title', { origin: 'top', distance: '20px' });
+    sr.reveal('#cars .car-card', { interval: 140 });
+    sr.reveal('#cars .price-note', { delay: 150, distance: '16px' });
+
+    // Các section nối tiếp phía dưới
+    sr.reveal('#news .news-head', { origin: 'top', distance: '20px' });
+    sr.reveal('#news .news-main', { origin: 'left', distance: '40px' });
+    sr.reveal('#news .news-item', { interval: 120, origin: 'right', distance: '30px' });
+
+    sr.reveal('#quote-form .quote-intro', { origin: 'left', distance: '36px' });
+    sr.reveal('#quoteForm', { origin: 'right', distance: '36px', delay: 120 });
+}
